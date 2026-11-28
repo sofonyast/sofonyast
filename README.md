@@ -10,7 +10,8 @@ I design, build and deploy my apps from start to finish: web apps, native iOS ap
 |---|---|---|
 | [Pages Due](https://github.com/sofonyast/PagesDue) | iPhone app for a daily reading goal. It keeps a streak and checks the page numbers with the camera. | Swift, SwiftUI, Vision |
 | [RepAlarm](https://github.com/sofonyast/RepAlarm) | iPhone app that locks social apps until you do push-ups. The camera counts the push-ups. | Swift, SwiftUI, Vision, Screen Time API |
-| [Bakery Management System](https://github.com/sofonyast/bakery-management-V2) | Web app for the daily operation of a bakery: products, stock, point of sale and production tasks. | Laravel, PHP, SQLite, Tailwind CSS, Docker |
+| [Bakery Management (React)](https://github.com/sofonyast/bakery-management-v2-react) · [live demo](https://sofonyast.github.io/bakery-management-v2-react/) | Web app for a bakery: dashboard, products, point of sale, stock and production tasks. It has 57 automated tests. | React, TypeScript, Vite, Vitest |
+| [Bakery Management (Laravel)](https://github.com/sofonyast/bakery-management-V2) | Web app for the daily operation of a bakery: products, stock, point of sale and production tasks. | Laravel, PHP, SQLite, Tailwind CSS, Docker |
 | [Expense Tracker](https://github.com/sofonyast/ExpenseTracker) | iPhone app to record income and expenses, with a home-screen widget. | Swift, SwiftUI, WidgetKit |
 | [Dev Roadmap](https://sofonyast.github.io/tracker/) | My learning roadmap as a web page. | HTML, CSS, JavaScript |
 
